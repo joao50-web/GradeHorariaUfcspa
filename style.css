@@ -1,0 +1,129 @@
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f4f6f8;
+  padding: 20px;
+}
+
+.container {
+  max-width: 1150px;
+  margin: auto;
+  background-color: #fff;
+  padding: 22px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,.08);
+}
+
+/* ===== CABEÇALHO ===== */
+
+.cabecalho {
+  border: 2px solid #000;
+  margin-bottom: 25px;
+}
+
+.linha-titulo {
+  background-color: #d0c0e9;
+  text-align: center;
+  font-weight: bold;
+  font-size: 20px;
+  padding: 14px;
+}
+
+.fundo-topo {
+  background-color: #ddceec;
+}
+
+.linha-info {
+  padding: 10px 14px;
+  border-top: 1px solid #000;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 12px;
+}
+
+.campo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+select {
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #aaa;
+  background-color: #fff;
+}
+
+/* ===== TABELA ===== */
+
+.tabela-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  font-size: 14px;
+  border-collapse: collapse;
+}
+
+th {
+  background-color: #dff3f7;
+  border: 1px solid #000;
+  padding: 8px;
+}
+
+td {
+  border: 1px solid #000;
+  background-color: #dff3f7;
+  padding: 7px;
+}
+
+.fixo {
+  background-color: #cfdfe3;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+td[contenteditable] {
+  background-color: #fff;
+}
+
+td[contenteditable]:focus {
+  background-color: #e8f4f7;
+  outline: none;
+}
+
+/* ===== BOTÃO ===== */
+
+button {
+  margin: 30px auto 0;
+  display: block;
+  padding: 12px 34px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+  background-color: #4aa3b8;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #3b8ea1;
+}
+
+/* ===== RESPONSIVO ===== */
+
+@media (max-width: 768px) {
+  .grid-2,
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
+}
